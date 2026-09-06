@@ -11,16 +11,11 @@
 
 Carver · [@carverfomo](https://x.com/carverfomo)
 
-I build tools around the moments people stop scrolling for. Stream clips, chat signals, automation, and the infrastructure that connects them.
+Hours of streaming. Seconds worth sharing.
 
-```ts
-const carver = {
-  builds: ["stream watchers", "clipping workflows", "creator payout tools"],
-  shares: ["AI workflows", "stream moments", "the code behind CUT"],
-  focus: "cutchain — Twitch and Kick moments, distributed on X",
-  approach: "find the signal, make the clip, publish the work",
-};
-```
+I work on finding those seconds and turning them into clips for X. I share the moments, the automation, and what goes into building CUT.
+
+**Now building [CUT](https://cutchain.live): a clipping network with tools to find the moment and a payout system for the people who spread it.**
 
 ### 🧰 Project stack
 
