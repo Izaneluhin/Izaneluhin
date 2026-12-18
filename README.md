@@ -1,72 +1,65 @@
-<h1 align="center">CARVER</h1>
-<p align="center"><strong>The moment is the signal. Build around it.</strong></p>
+<img src="assets/banner.png" width="100%" alt="carver" />
 
-<p align="center">
-  <a href="https://x.com/carverfomo"><img src="https://img.shields.io/badge/X-%40carverfomo-08070c?style=for-the-badge&logo=x&logoColor=53fc18" alt="Carver on X"></a>
-  <a href="https://cutchain.live"><img src="https://img.shields.io/badge/CUT-cutchain.live-08070c?style=for-the-badge&labelColor=9146ff&color=08070c" alt="CUT website"></a>
-  <a href="https://github.com/Izaneluhin/cutchain"><img src="https://img.shields.io/badge/OPEN_SOURCE-cutchain-08070c?style=for-the-badge&logo=github&logoColor=53fc18" alt="cutchain repository"></a>
+<p align="left">
+  <a href="https://vectorx.media"><img src="https://img.shields.io/badge/vectorx.media-0d0e10?style=for-the-badge&logo=googlechrome&logoColor=white" alt="vectorx.media" /></a>
+  <a href="https://x.com/carverfomo"><img src="https://img.shields.io/badge/@carverfomo-0d0e10?style=for-the-badge&logo=x&logoColor=white" alt="x" /></a>
+  <a href="https://x.com/VectorX_Media"><img src="https://img.shields.io/badge/@VectorX__Media-0d0e10?style=for-the-badge&logo=x&logoColor=white" alt="vector x on x" /></a>
+  <a href="https://t.me/carverfomo"><img src="https://img.shields.io/badge/telegram-0d0e10?style=for-the-badge&logo=telegram&logoColor=white" alt="telegram" /></a>
 </p>
 
-### ✂️ About me
+### hey, i'm carver
 
-Carver · [@carverfomo](https://x.com/carverfomo)
+i build media on X, out of prague.
 
-Hours of streaming. Seconds worth sharing.
+most of what people watch now is a clip. someone's three hour stream, cut down to the twelve seconds that actually matter. my work is finding those seconds and getting them in front of the right people, fast.
 
-I work on finding those seconds and turning them into clips for X. I share the moments, the automation, and what goes into building CUT.
+that work has a name now: **[Vector X](https://vectorx.media)**, a network of clip accounts on X across finance, streaming and gaming, where brands sit inside the clip instead of next to it.
 
-**Now building [CUT](https://cutchain.live): a clipping network with tools to find the moment and a payout system for the people who spread it.**
+<br />
 
-### 🧰 Project stack
+### what i work on
+
+| | |
+|:--|:--|
+| **the moment** | reading long streams and interviews for the spike: chat, audio, reactions |
+| **the cut** | ffmpeg pipelines, burned-in captions, the first two seconds that decide everything |
+| **the network** | accounts across niches, each one run by a real person |
+| **the surface** | sites and tools that load fast and say one thing well |
+
+<br />
+
+### tools i reach for
 
 <p>
-  <img src="https://img.shields.io/badge/Python-08070c?style=for-the-badge&logo=python&logoColor=53fc18" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-08070c?style=for-the-badge&logo=typescript&logoColor=9146ff" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node.js-08070c?style=for-the-badge&logo=nodedotjs&logoColor=53fc18" alt="Node.js">
-  <img src="https://img.shields.io/badge/Solidity-08070c?style=for-the-badge&logo=solidity&logoColor=9146ff" alt="Solidity">
-  <img src="https://img.shields.io/badge/viem-08070c?style=for-the-badge&logo=ethereum&logoColor=53fc18" alt="viem">
-  <img src="https://img.shields.io/badge/Foundry-08070c?style=for-the-badge&logoColor=9146ff" alt="Foundry">
+  <img src="https://img.shields.io/badge/python-0d0e10?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/typescript-0d0e10?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/javascript-0d0e10?style=flat-square&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/node.js-0d0e10?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/ffmpeg-0d0e10?style=flat-square&logo=ffmpeg&logoColor=white" />
+  <img src="https://img.shields.io/badge/playwright-0d0e10?style=flat-square&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/html-0d0e10?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/css-0d0e10?style=flat-square&logo=css&logoColor=white" />
+  <img src="https://img.shields.io/badge/linux-0d0e10?style=flat-square&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/netlify-0d0e10?style=flat-square&logo=netlify&logoColor=white" />
+  <img src="https://img.shields.io/badge/claude-0d0e10?style=flat-square&logo=claude&logoColor=white" />
 </p>
 
-### 🛠 What I work on
+<br />
 
-| Area | What it does |
-| --- | --- |
-| **Stream signals** | Read Twitch and Kick chat, compare activity with each stream's baseline, and flag moments worth clipping. |
-| **Clipping workflows** | Turn stream moments into clips with a caption and an audience on X. |
-| **CUT network** | Connect clip accounts through a shared watermark and a planned weekly payout system. |
-| **Payout infrastructure** | Split project fees with fixed contract shares and prepare view-weighted claim rounds. |
+### right now
 
-### 🎬 Building CUT
-
-<a href="https://github.com/Izaneluhin/cutchain"><img src="https://raw.githubusercontent.com/Izaneluhin/cutchain/472b1db67ccdc637948d637d581a81810784d0ba/assets/banner.png" width="100%" alt="CUT — Clip. Post. Get paid. — pixel scissors and editing timeline"></a>
-
-**A stream has a moment. Chat catches it. A clip takes it further.**
-
-[cutchain](https://github.com/Izaneluhin/cutchain) brings together a chat watcher, a moment board, fee-split contracts, and launch tooling for CUT on Robinhood Chain.
-
-- **Watch:** detect chat spikes and request Twitch clips when API credentials are configured.
-- **Post:** clippers edit and publish on their own X accounts, with the CUT watermark from second three.
-- **Pay:** the planned clipper pool is funded by token trading fees and allocated by verified views. Weekly totals depend on fees collected.
-
-**Current stage:** pre-launch. The public board uses demo data. Account verification and weekly view checks are handled by the operator. The code is available without holding CUT.
-
-[Visit the site](https://cutchain.live) · [Explore the code](https://github.com/Izaneluhin/cutchain) · [Clipper rules](https://github.com/Izaneluhin/cutchain/blob/main/docs/CLIPPERS.md) · [Payout process](https://github.com/Izaneluhin/cutchain/blob/main/docs/PAYOUTS.md)
-
-### 👛 My wallets
-
-Personal wallet addresses — not the CUT token contract.
-
-**Solana**
 ```text
-2iAipAWpNj66CgERnMsV622iMjsixYbGg3xhfr58dLCR
+building    Vector X into the clip network on X
+studying    AI, in prague
+open to     brands that want to be inside the clip, not next to it
 ```
 
-**Robinhood Chain**
-```text
-0xEd6A396CDA467575706e079F6cA572d54a9c3D74
-```
+<br />
 
----
+### talk to me
 
-<p align="center"><strong>Find the moment. Cut it. Put it in the feed.</strong><br><a href="https://x.com/carverfomo">@carverfomo</a> · <a href="https://cutchain.live">cutchain.live</a></p>
+brands and partnerships: [vectorx.media](https://vectorx.media) · telegram [@carverfomo](https://t.me/carverfomo) · [book a 20 min call](https://cal.com/vector-x-iqpsqn/vector-x-intro-call)
+
+<br />
+
+<sub>prague · the moment is the signal</sub>
